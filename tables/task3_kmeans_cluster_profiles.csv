@@ -1,0 +1,5 @@
+Cluster,customers,avg_tenure,avg_monthly_charge,pct_month_to_month,churn_rate
+3,2632,21.9,83.4,91.6,46.9
+0,1709,11.5,34.8,83.0,26.7
+1,1583,61.4,91.1,2.8,10.0
+2,1119,47.9,29.4,0.2,1.9

@@ -1,0 +1,4 @@
+risk_tier,customers,actual_churn_rate,avg_monthly_charge
+High,288,66.3,78.1
+Medium,197,43.1,73.0
+Low,924,10.6,57.8

@@ -1,0 +1,5 @@
+Strategy,Customers contacted,Churners reached,Churners kept (expected),Revenue kept ($),Discount + contact cost ($),Net benefit ($),Churn rate after
+A. Do nothing,0,0,0.0,0.0,0.0,0.0,26.54
+B. Contact everyone,1409,374,112.2,97973.64,51580.65,46392.99,18.58
+C. Contact model-flagged (score >= 0.34),485,276,82.8,75176.46,20883.09,54293.37,20.67
+D. Contact High tier only (score >= 0.50),288,191,57.3,53294.4,12724.92,40569.48,22.48

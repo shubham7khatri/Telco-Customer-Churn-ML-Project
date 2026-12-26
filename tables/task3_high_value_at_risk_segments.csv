@@ -1,0 +1,9 @@
+TenureGroup,Contract,customers,churn_rate,avg_monthly_charge,expected_monthly_revenue_loss
+0-12 months,Month-to-month,370,74.6,92.3,25486.8
+25-48 months,Month-to-month,395,43.5,95.8,16477.8
+13-24 months,Month-to-month,273,53.8,93.6,13765.8
+49-72 months,Month-to-month,226,31.0,98.0,6861.7
+49-72 months,One year,349,19.2,101.0,6767.8
+25-48 months,One year,145,21.4,97.6,3027.1
+49-72 months,Two year,520,5.6,101.0,2929.0
+25-48 months,Two year,41,4.9,100.0,200.0

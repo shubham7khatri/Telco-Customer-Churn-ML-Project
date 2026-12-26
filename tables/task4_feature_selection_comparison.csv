@@ -1,0 +1,4 @@
+Feature set,CV ROC-AUC,CV F1
+5 core features (manual),0.8374,0.5579
+All 29 features,0.8449,0.5904
+All features + L1 automatic selection,0.8453,0.5856

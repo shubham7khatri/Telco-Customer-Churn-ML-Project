@@ -1,0 +1,22 @@
+,data_type,unique_values,missing_values,example
+customerID,object,7043,0,7590-VHVEG
+gender,object,2,0,Female
+SeniorCitizen,int64,2,0,0
+Partner,object,2,0,Yes
+Dependents,object,2,0,No
+tenure,int64,73,0,1
+PhoneService,object,2,0,No
+MultipleLines,object,3,0,No phone service
+InternetService,object,3,0,DSL
+OnlineSecurity,object,3,0,No
+OnlineBackup,object,3,0,Yes
+DeviceProtection,object,3,0,No
+TechSupport,object,3,0,No
+StreamingTV,object,3,0,No
+StreamingMovies,object,3,0,No
+Contract,object,3,0,Month-to-month
+PaperlessBilling,object,2,0,Yes
+PaymentMethod,object,4,0,Electronic check
+MonthlyCharges,float64,1585,0,29.85
+TotalCharges,object,6531,0,29.85
+Churn,object,2,0,No

@@ -1,0 +1,9 @@
+,,customers,churn_rate
+Gender,Female,3488,26.9
+Gender,Male,3555,26.2
+Has partner,No,3641,33.0
+Has partner,Yes,3402,19.7
+Has dependents,No,4933,31.3
+Has dependents,Yes,2110,15.5
+Senior citizen,No,5901,23.6
+Senior citizen,Yes,1142,41.7

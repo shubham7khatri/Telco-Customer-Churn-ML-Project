@@ -1,0 +1,5 @@
+,Test ROC-AUC
+Gradient Boosting,0.845
+Random Forest,0.842
+Logistic Regression,0.841
+Decision Tree,0.831
